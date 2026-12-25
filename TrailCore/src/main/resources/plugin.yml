@@ -1,0 +1,13 @@
+name: TrailCore
+version: '1.0.0'
+main: trail.core.TrailCore
+api-version: '1.21'
+depend: [BlissGems]
+commands:
+  trailcore:
+    description: TrailCore merchant administration
+    permission: trailcore.admin
+    usage: /trailcore egg
+permissions:
+  trailcore.admin:
+    default: op
